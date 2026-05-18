@@ -16,3 +16,13 @@
 另外apikey已经被我删除了，代码是ai写的部分的东西是我提的
 
 喜欢就好，不喜勿喷，我毕竟不是专业的人，绝对绝对的业余
+
+转录的视频的链接可以看到相关的视频
+
+（脑关键性 - 优化神经计算 - Artem Kirsanov）
+https://www.bilibili.com/video/BV1cx4y1Y7Rv/?spm_id_from=333.1387.favlist.content.click
+
+（鬼谷说关于神经的系列）
+https://www.bilibili.com/video/BV14F411b7vm?spm_id_from=333.788.videopod.sections&vd_source=ecf885385fbd1b225f3680bc5cd6472b
+
+然后我记得好像还有一篇nature的论文，但我不记得是在哪里下载的了
